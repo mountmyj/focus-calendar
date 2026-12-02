@@ -1,0 +1,11 @@
+*.class
+out/
+bin/
+.vscode/
+.idea/
+# 运行时数据与日志（事件序列化/文本备份、已触发提醒、专注状态、日志）
+*.ser
+*.log
+app.err
+events.txt
+focus.properties
